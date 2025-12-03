@@ -49,47 +49,10 @@
             box-shadow: 0 0 20px rgba(0,0,0,0.1);
         }
 
-        /* HEADER */
-        .header {
-            padding: 20px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            background-color: var(--bg-gray);
-        }
-
-        .header-profile {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .avatar {
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            background-color: var(--chipotle-brown);
-            color: white;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-weight: bold;
-            border: 2px solid white;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-        }
-
-        .location-selector {
-            font-weight: 700;
-            color: var(--chipotle-brown);
-            display: flex;
-            align-items: center;
-            gap: 5px;
-            cursor: pointer;
-        }
-
         /* DASHBOARD (HOME) */
         #view-dashboard {
-            padding: 0 20px 80px 20px;
+            /* Adjusted padding since header and bottom nav are removed */
+            padding: 20px;
             animation: fadeIn 0.3s ease-in-out;
         }
 
@@ -259,6 +222,20 @@
             margin-bottom: 10px;
         }
 
+        .avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: var(--chipotle-brown);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            border: 2px solid white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
         .person-name {
             font-weight: 700;
             color: var(--chipotle-brown);
@@ -337,38 +314,6 @@
             gap: 10px;
         }
 
-        /* BOTTOM NAV (Decorative) */
-        .bottom-nav {
-            position: fixed;
-            bottom: 0;
-            width: 100%;
-            max-width: 400px;
-            background: var(--card-white);
-            display: flex;
-            justify-content: space-around;
-            padding: 15px 0;
-            border-top: 1px solid #eee;
-            z-index: 5;
-        }
-
-        .nav-item {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            color: var(--text-light);
-            font-size: 10px;
-            gap: 4px;
-            cursor: pointer;
-        }
-
-        .nav-item.active {
-            color: var(--chipotle-red);
-        }
-
-        .nav-icon {
-            font-size: 20px;
-        }
-
         /* NOTIFICATION TOAST */
         .toast {
             position: fixed;
@@ -416,18 +361,9 @@
     
     <!-- DASHBOARD VIEW -->
     <div id="view-dashboard">
-        <div class="header">
-            <div class="header-profile">
-                <div class="avatar">MG</div>
-                <div>
-                    <div style="font-size: 12px; color: #777;">Welcome,</div>
-                    <div class="location-selector">Mark (GM) <i class="fas fa-chevron-down" style="font-size: 10px;"></i></div>
-                </div>
-            </div>
-            <i class="fas fa-bell" style="color: var(--chipotle-brown); font-size: 20px;"></i>
-        </div>
+        <!-- Header removed as requested -->
 
-        <div style="padding: 0 20px;">
+        <div>
             <h3 class="section-title">Store Status: Denver #2041</h3>
             
             <div class="metrics-row">
@@ -493,7 +429,7 @@
     <div id="view-detail">
         <div class="detail-header">
             <button class="back-btn" onclick="closeDetailView()">
-                <i class="fas fa-chevron-left"></i> Home
+                <i class="fas fa-chevron-left"></i> Back
             </button>
             <div class="detail-title">Swap Request</div>
         </div>
@@ -552,25 +488,7 @@
         </div>
     </div>
 
-    <!-- BOTTOM NAVIGATION -->
-    <div class="bottom-nav">
-        <div class="nav-item active">
-            <i class="fas fa-home nav-icon"></i>
-            <span>Home</span>
-        </div>
-        <div class="nav-item">
-            <i class="fas fa-newspaper nav-icon"></i>
-            <span>News</span>
-        </div>
-        <div class="nav-item">
-            <i class="fas fa-calendar-alt nav-icon"></i>
-            <span>Schedule</span>
-        </div>
-        <div class="nav-item">
-            <i class="fas fa-users nav-icon"></i>
-            <span>People</span>
-        </div>
-    </div>
+    <!-- Bottom Nav Removed as requested -->
 
     <!-- TOAST NOTIFICATION -->
     <div id="toast" class="toast">
